@@ -24,9 +24,13 @@ I build web applications and Linux labs to learn how software works from the API
 
 ## Tech stack
 
-- **Languages** · JavaScript, TypeScript, Java, Dart, PowerShell
-- **Web and data** · Node.js, NestJS, Flutter, PostgreSQL, MySQL
-- **Systems and deployment** · Linux, Docker Compose, GitHub Actions, Prometheus, Grafana
+- **Languages and scripting** · JavaScript, TypeScript, Java, Dart, SQL, Python, Bash, PowerShell
+- **Web** · HTML, CSS, React, Three.js, GSAP, esbuild
+- **Backend and databases** · Node.js, NestJS, Express, REST APIs, Zod, PostgreSQL, MySQL
+- **Mobile and desktop** · Flutter, Java Swing and AWT, Windows Presentation Foundation (WPF) and XAML
+- **Systems and networking** · Ubuntu, systemd, VirtualBox, SSH, WireGuard, Windows Defender Firewall
+- **Monitoring** · Prometheus, Grafana, Node Exporter, Blackbox Exporter
+- **Testing and delivery** · Jest, Docker, Docker Compose, GitHub Actions, GitHub Pages, Vercel
 
 ## Let’s connect
 
