@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>Computer Science student at BINUS University</strong><br>
-  Backend development · Databases · Linux systems
+  Software Engineering & Development · Infrastructure & Networking · IT Systems Administration
 </p>
 
 <p align="center">
